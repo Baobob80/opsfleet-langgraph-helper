@@ -1,0 +1,24 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.pyd
+*.pyo
+
+# Virtual env
+.venv/
+venv/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+
+# Local env files
+.env
+
+# Local data (generated)
+data/*.sqlite*
+data/db/*.sqlite*
+data/memory*.sqlite*
+data/interactions.log
+*.log
